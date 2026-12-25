@@ -1,8 +1,8 @@
-:HL["/farmhouse-preview/_next/static/chunks/41260aprwql4j.css","style"]
+:HL["/farmhouse-preview/_next/static/chunks/158vc-9-afa82.css","style"]
 :HL["/farmhouse-preview/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/farmhouse-preview/_next/static/media/b3db9f750640a943-s.p.0dguglgc-iz4q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"acacia-honey","s":[]},"h":131168,"c":"$Q4"}]]
-2:[["children",{"s":"product","h":262240,"c":"$Q3"}]]
-1:[["children",{"s":"(shop)","h":262240,"c":"$Q2"}]]
-0:{"b":"tPcipP_b08vB30Lb2hlbK","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+2:[["children",{"s":"product","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(shop)","h":262176,"c":"$Q2"}]]
+0:{"b":"AKU3LrONvLpjpuKq7ZiWm","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
